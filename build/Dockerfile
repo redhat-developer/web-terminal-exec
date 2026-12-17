@@ -1,5 +1,5 @@
 # https://access.redhat.com/containers/?tab=tags#/registry.access.redhat.com/ubi9/go-toolset
-FROM registry.access.redhat.com/ubi9/go-toolset:1.26.5-1784190466 AS builder
+FROM registry.access.redhat.com/ubi9/go-toolset:1797464516 AS builder
 ENV GOPATH=/go/
 USER root
 WORKDIR /web-terminal-exec
